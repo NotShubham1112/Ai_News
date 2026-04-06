@@ -1,0 +1,42 @@
+[
+  {
+    "id": "5c0201e62682",
+    "title": "Neural Networks Achieve Breakthrough",
+    "url": "https://example.com/nn",
+    "source": "AI Research",
+    "summary": "Neural networks have achieved a breakthrough in pattern recognition, significantly advancing the capabilities of artificial intelligence in analyzing complex data.",
+    "date": "2026-04-06T22:09:21.699428"
+  },
+  {
+    "id": "b786d2352310",
+    "title": "Quantum Computing Reaches New Milestone",
+    "url": "https://example.com/quantum-2026",
+    "source": "Science Daily",
+    "summary": "Quantum computers achieve new computational milestone",
+    "date": "2026-04-06T22:09:08.399989"
+  },
+  {
+    "id": "6cfdde6fe906",
+    "title": "AI Breakthroughs in 2026",
+    "url": "https://example.com/ai-2026",
+    "source": "Tech Weekly",
+    "summary": "Latest advancements in artificial intelligence",
+    "date": "2026-04-06T22:09:08.400016"
+  },
+  {
+    "id": "b786d2352310",
+    "title": "Quantum Computing Reaches New Milestone",
+    "url": "https://example.com/quantum-2026",
+    "source": "Science Daily",
+    "summary": "Quantum computers achieve new computational milestone",
+    "date": "2026-04-06T22:09:08.400020"
+  },
+  {
+    "id": "6cfdde6fe906",
+    "title": "AI Breakthroughs in 2026",
+    "url": "https://example.com/ai-2026",
+    "source": "Tech Weekly",
+    "summary": "Latest advancements in artificial intelligence",
+    "date": "2026-04-06T22:09:08.400022"
+  }
+]
