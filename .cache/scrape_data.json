@@ -1,0 +1,42 @@
+{
+  "topic": "Quantum Computing",
+  "article_count": 2,
+  "articles": [
+    {
+      "title": "Why the mind-bending physics of quantum computing is terrifying for bitcoin and crypto - CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZGxMTFk3MmFzRVljeTNIOW9wa0xrNEtESTNpdzlTdlBuaUhFaHVkMTB1Rng2X0g4ZUpYbGRQVHNHR0lyMm11SGtVbU5YS0hQN2diRkxZWHgwWkhfQmxqNmZEazVGTmJMNFpYeWZUUVE0bTdBYVVwYXJ6d2pva1BMdlBYWldUNGRsdVNYaU9rb1VMZHZHQWNhSDlpVHhidHBHM2dOQnkwT2hrZ01WVWp5Ymp2TEhkSnVjT2I2SG1IdUlYV1pYMWtWRHNFdm5uWUE?oc=5",
+      "source": "CoinDesk",
+      "content": "Content not available",
+      "summary": "Content not available",
+      "data_points": [],
+      "scraped_at": "2026-04-06 21:43:54"
+    },
+    {
+      "title": "New Advances Bring the Era of Quantum Computers Closer Than Ever - Quanta Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQal9DZDlPckdqYjRuQTlrQ0d4N0o3b1Q0YS15aDRYNjE5NXNvUks3dzU4MFdJbFk1VFYzOWVyNUZEOE9CUjFiZWJZTUlfUEo0cnlxMEhtTkc1U1NVZzlveURnWXFuNGdGTXc3aExfbml2Qnhva2djUG5fejBLTFhVTmNKN0ZIdk1DR1JsbW5YZFVOZlVlWVdfcFVfa0syLWlVWWdCYjZvY3c?oc=5",
+      "source": "Quanta Magazine",
+      "content": "Content not available",
+      "summary": "Content not available",
+      "data_points": [],
+      "scraped_at": "2026-04-06 21:43:55"
+    }
+  ],
+  "keywords": [
+    "quantum",
+    "content",
+    "available",
+    "mind",
+    "bending",
+    "physics",
+    "computing",
+    "terrifying",
+    "bitcoin",
+    "crypto"
+  ],
+  "sources": [
+    "CoinDesk",
+    "Quanta Magazine"
+  ],
+  "timestamp": "2026-04-06 21:43:55",
+  "status": "success"
+}
