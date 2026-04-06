@@ -1,0 +1,29 @@
+# Cosmic CoWork AI - Requirements
+# Full Implementation with MCP Server Integration
+
+# Core Dependencies
+beautifulsoup4==4.12.2
+requests==2.31.0
+rich==13.7.0
+pyfiglet==0.8.post1
+
+# Git Integration
+GitPython==3.1.40
+
+# Data Processing
+lxml==5.1.0
+
+# MCP Server Support
+# Note: MCP servers are external services
+# See MCP_SERVERS.md for setup instructions
+
+# Optional: Enhanced LLM Support
+# openai==1.0.0
+# anthropic==0.8.0
+
+# Development Dependencies
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1

@@ -1,0 +1,52 @@
+{
+  "mcpServers": {
+    "web-search": {
+      "command": "python",
+      "args": ["-m", "mcp.server.web_search"],
+      "env": {
+        "SEARCH_ENGINE": "google",
+        "MAX_RESULTS": "10"
+      }
+    },
+    "browser": {
+      "command": "python",
+      "args": ["-m", "mcp.server.browser"],
+      "env": {
+        "HEADLESS": "true",
+        "TIMEOUT": "30"
+      }
+    },
+    "filesystem": {
+      "command": "python",
+      "args": ["-m", "mcp.server.filesystem", "."],
+      "env": {}
+    },
+    "git": {
+      "command": "python",
+      "args": ["-m", "mcp.server.git"],
+      "env": {
+        "GIT_AUTHOR_NAME": "Cosmic CoWork AI",
+        "GIT_AUTHOR_EMAIL": "cosmic@automation.local"
+      }
+    },
+    "markdown": {
+      "command": "python",
+      "args": ["-m", "mcp.server.markdown"],
+      "env": {}
+    },
+    "shell": {
+      "command": "python",
+      "args": ["-m", "mcp.server.shell"],
+      "env": {
+        "ALLOWED_COMMANDS": "git,python,echo,ls,cat"
+      }
+    },
+    "scheduler": {
+      "command": "python",
+      "args": ["-m", "mcp.server.scheduler"],
+      "env": {
+        "DEFAULT_TIME": "09:00"
+      }
+    }
+  }
+}
